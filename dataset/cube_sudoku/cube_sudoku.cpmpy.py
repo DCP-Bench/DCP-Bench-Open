@@ -1,4 +1,4 @@
-# Category: cube_sudoku_benchmark
+# Category: community
 # Name: Cube Sudoku
 # Source: Patrick Schibli / Dream Factory, Cube Sudoku Benchmark v1.0.0 (CC BY 4.0)
 # Source description: https://www.dream-factory.app/cubesudoku/en/datasets
