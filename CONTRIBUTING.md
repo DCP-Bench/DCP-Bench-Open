@@ -12,7 +12,7 @@ The process for adding a new problem is straightforward. Please follow these ste
     *   `<problem_name>/<problem_name>.cpmpy.py`: This file contains the constraint model written in CPMpy.
     *   `<problem_name>/<problem_name>.json`: This file contains the problem instances as a list of JSON objects.
     *   `<problem_name>/metadata.json`: The problem's facts for indexing and filtering. Generate it with `python -m dcp_bench.problems sync <problem_name>`.
-3.  **Add the problem source** to `SOURCES.md` if it comes from a new source not already listed (this is optional but encouraged).
+3.  **Add the problem source** to `SOURCES.md` under `community` (or the matching collection if it belongs to an existing one; this is optional but encouraged).
 4.  **Run the self-consistency check** by executing the `self_consistency.py` script. This ensures that your files are correctly formatted and the provided example solution is valid.
 5.  **Run the dataset audit**, which is what CI enforces:
 
@@ -51,7 +51,7 @@ Use it to select problems, for example `python -m dcp_bench.problems list --cate
 
 Please follow the structure of existing problems. We use `dataset/csplib_054_n_queens/csplib_054_n_queens.cpmpy.py` as an example.
 
-1.  **Origin:** Include the category and source links as `# Key: value` comments at the top of the file, followed by a blank line. `metadata.json` is generated from them. The keys are `Category`, `Source`, `Source description`, `Source model`, `Problem instances`, `Misc`, `Name` and `Timeout`, and a source may be a URL or a citation. Older problems also use `Description`, `Model source`, `Example model`, `Source and problem instances` and `Source description and problem instances`, which `dcp_bench/problems.py` reads as well; any other key fails the audit.
+1.  **Origin:** Include the category and source links as `# Key: value` comments at the top of the file, followed by a blank line. `metadata.json` is generated from them. Use `# Category: community` for new problems that do not belong to one of the existing collections in `SOURCES.md`. The keys are `Category`, `Source`, `Source description`, `Source model`, `Problem instances`, `Misc`, `Name` and `Timeout`, and a source may be a URL or a citation. Older problems also use `Description`, `Model source`, `Example model`, `Source and problem instances` and `Source description and problem instances`, which `dcp_bench/problems.py` reads as well; any other key fails the audit.
 
     ```python
     # Category: csplib
