@@ -6,4 +6,5 @@ sequence starts to be processed by the first machine; and so on. The time requir
 is `ProcesTime_{j, m}`. The problem aims to minimize the total makespan. The goal is to find a sequence of jobs that
 minimize the makespan: the time when all jobs have been processed.
 
-Print the optimal makespan (makespan) as an integer.
+Print the sequence of jobs (sequence) as a list of integers, where sequence[k] is the 0-based index (in `jobs`) of the job
+processed k-th, and the optimal makespan (makespan) of that sequence as an integer.

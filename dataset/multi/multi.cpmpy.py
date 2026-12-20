@@ -71,6 +71,7 @@ model.solve()
 
 # Print the solution
 solution = {
+    "shipments": x.value().tolist(),
     "total_cost": int(total_cost.value())
 }
 print(json.dumps(solution))

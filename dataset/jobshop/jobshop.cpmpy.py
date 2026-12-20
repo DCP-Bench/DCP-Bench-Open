@@ -52,11 +52,15 @@ for machine in machines:
 model += (makespan == max(end_times.flatten()))
 model.minimize(makespan)
 
+# The start time of each real task, one list per job
+task_starts = [[start_times[j, t] for t in range(len(job))] for j, job in enumerate(jobs_data)]
+
 # Solve the model
 model.solve()
 
 # Print the solution
 solution = {
+    "start_times": [[int(v.value()) for v in row] for row in task_starts],
     "makespan": makespan.value()
 }
 print(json.dumps(solution))

@@ -51,5 +51,5 @@ model.minimize(travel_distance)
 model.solve()
 
 # Print
-solution = {"travel_distance": int(travel_distance.value())}
+solution = {"successor": x.value().tolist(), "travel_distance": int(travel_distance.value())}
 print(json.dumps(solution))

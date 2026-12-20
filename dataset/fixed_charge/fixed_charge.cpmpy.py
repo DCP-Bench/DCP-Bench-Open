@@ -61,5 +61,5 @@ model.maximize(z)
 
 model.solve()
 
-solution = {"z": z.value()}
+solution = {"rent": rent.value().tolist(), "produce": produce.value().tolist(), "z": z.value()}
 print(json.dumps(solution))

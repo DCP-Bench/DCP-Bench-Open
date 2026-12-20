@@ -30,6 +30,7 @@ This is the text a model is written from, so it has to be complete without the r
 *   The description should be easy to understand and avoid overly technical terms.
 *   Write Markdown: put diagrams, grids and aligned tables of data in a fenced code block (` ```text `), or their layout is lost when rendered. Formulas go in `\( ... \)` or `$ ... $`.
 *   It must end with a `Print` statement that specifies the decision variable(s) to be included in the solution output. This statement is crucial for evaluation. The variable names should be enclosed in parentheses, e.g., `(queens)`.
+*   For an optimisation problem, print the solution itself (e.g. the tour or the schedule), not only its objective value: a value alone cannot be checked without solving the problem again.
 
 ```markdown
 Can \( n \) queens (of the same color) be placed on a \( n \times n \) chessboard so that none of the queens can attack

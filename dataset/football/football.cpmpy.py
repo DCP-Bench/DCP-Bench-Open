@@ -52,8 +52,11 @@ model += [z <= budget]
 model += [num_player_chosen >= 11]
 
 model.maximize(z)
+
+# The choice of each listed player, one list per position
+selected = [[x[i, j] for j in range(num_players[i])] for i in range(num_types)]
 model.solve()
 
-solution = {"z": z.value()}
+solution = {"selected": [[bool(v.value()) for v in row] for row in selected], "z": z.value()}
 print(json.dumps(solution))
 # End of CPMPy script

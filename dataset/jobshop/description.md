@@ -10,4 +10,6 @@ There are several constraints for the job shop problem:
 - A machine can only work on one task at a time.
 - A task, once started, must run to completion.
 
-Print the optimal makespan (makespan), which is the total time taken to complete all jobs.
+Print the start time of every task (start_times) as a list of lists of integers, where start_times[j][t] is the start time
+of task t of job j (one entry per task of the job), and the optimal makespan (makespan), which is the total time taken to
+complete all jobs.

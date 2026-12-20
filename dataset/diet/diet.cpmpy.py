@@ -36,6 +36,6 @@ model = Model(
 model.solve()
 
 # Print the solution
-solution = {"cost": cost.value()}
+solution = {"units": x.value().tolist(), "cost": cost.value()}
 print(json.dumps(solution))
 # End of CPMPy script
