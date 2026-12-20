@@ -14,4 +14,5 @@ Pineapple cheesecake (1 piece) 500           0            4      5
 `price` holds the price of one unit of each food, in the order of the table, and `limits` holds the minimum required of
 each nutrition type: calories, chocolate, sugar and fat. Each food is bought in a whole number of units.
 
-Print the optimal cost of the diet (cost).
+Print the number of units bought of each food (units) as a list of integers, in the order of the table, and the optimal
+cost of the diet (cost).

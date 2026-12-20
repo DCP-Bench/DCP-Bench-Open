@@ -44,6 +44,6 @@ model.minimize(final_sum)
 model.solve()
 
 # Print the solution
-solution = {"final_sum": final_sum.value()}
+solution = {"position": x.value().tolist(), "final_sum": final_sum.value()}
 print(json.dumps(solution))
 # End of CPMPy script

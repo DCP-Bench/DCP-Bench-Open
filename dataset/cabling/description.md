@@ -10,4 +10,5 @@ times that distance.
 The problem: how we can place these devices in such an order, so that sum
 of all cable lengths would be as short as possible?
 
-Print the optimal sum of all cable lengths (final_sum).
+Print the position of each device (position) as a list of integers, where position[i] is the 0-based rack position of the
+i-th device in `devices`, and the optimal sum of all cable lengths (final_sum).

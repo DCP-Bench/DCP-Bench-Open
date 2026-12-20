@@ -46,4 +46,6 @@ s5: 9.5
 
 Also, you must buy at least eleven players in total.
 
-Print out the total price of the players you have selected (z) in GBP thousands; e.g. if the total is GBP 12.345 million, the output should be 12345.
+Print which players you buy (selected) as a list of lists of booleans, one list per position in the order of the table
+(goalkeepers, defenders, midfielders, strikers) with one entry per listed player, and the total price of the players you
+have selected (z) in GBP thousands; e.g. if the total is GBP 12.345 million, the output should be 12345.

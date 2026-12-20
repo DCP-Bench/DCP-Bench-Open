@@ -54,6 +54,7 @@ model.solve()
 
 # Output
 solution = {
+    "shook": y.value().tolist(),
     "hil": hil.value()
 }
 print(json.dumps(solution))

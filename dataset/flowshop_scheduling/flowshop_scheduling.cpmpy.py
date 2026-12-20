@@ -74,6 +74,7 @@ model.solve()
 
 # Print the solution
 solution = {
+    "sequence": sequence.value().tolist(),
     "makespan": makespan.value()
 }
 print(json.dumps(solution))

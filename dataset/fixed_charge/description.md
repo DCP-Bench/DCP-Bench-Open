@@ -9,4 +9,5 @@ each product is made in a whole number of units. The company would like to
 maximize its profit: the profit on the units made, less the cost of the
 machines rented.
 
-Print the maximum profit that the company can make (z).
+Print whether each machine is rented (rent) as a list of booleans, the number of units made of each product (produce) as
+a list of integers, and the maximum profit that the company can make (z).

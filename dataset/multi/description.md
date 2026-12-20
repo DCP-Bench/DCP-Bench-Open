@@ -4,4 +4,5 @@ destination `j` has a certain demand for each product `p` `Demand_{j,p}`. The co
 from origin `i` to destination `j` is `ShippingCost_{i, j, p}`. The problem aims to minimize the total cost of shipping
 all products from the origins to the destinations.
 
-Print the optimized cost (total_cost) as an integer.
+Print the units shipped (shipments) as a list of lists of lists of integers, where shipments[i][j][p] is the number of
+units of product `p` shipped from origin `i` to destination `j`, and the optimized cost (total_cost) as an integer.

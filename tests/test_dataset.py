@@ -264,6 +264,17 @@ solution = {"t": t.value().tolist(), "cost": int(model.objective_value())}
                 problems_found[path.parent.name] = "description in the reference's docstring"
         self.assertFalse(problems_found, problems_found)
 
+    def test_outputs_are_not_only_the_objective(self):
+        """A solution must show how it is reached: printing only the objective value leaves nothing to check."""
+        only_objective = []
+        for path in sorted((ROOT / "dataset").rglob("*.cpmpy.py")):
+            source = path.read_text(encoding="utf-8-sig")
+            model, outputs = load_reference(source, embedded_instance(source))
+            objective = getattr(model, "objective_", None)
+            if objective is not None and len(outputs) == 1 and str(next(iter(outputs.values()))) == str(objective):
+                only_objective.append(path.parent.name)
+        self.assertFalse(only_objective, only_objective)
+
     def test_metadata_is_current(self):
         """metadata.json says what the reference says. Fix: python -m dcp_bench.problems sync PROBLEM"""
         stale = {}
